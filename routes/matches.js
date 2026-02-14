@@ -17,7 +17,7 @@ router.get('/', async (req, res) => {
                 status: 'live',
                 startTime: '2026-02-14T19:00:00',
                 events: [
-                    { minute: 15, type: 'Гол', player: 'Иванов', team: 'home' },
+                    { minute: 15, type: 'Гол', player: '', team: 'home' },
                     { minute: 32, type: 'Жёлтая карточка', player: 'Петров', team: 'away' },
                     { minute: 45, type: 'Гол', player: 'Сидоров', team: 'home' }
                 ]
