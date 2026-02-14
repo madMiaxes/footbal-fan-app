@@ -249,3 +249,21 @@ header p {
         font-size: 1.5em;
     }
 }
+#notifications-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 10000;
+}
+
+.notification-alert {
+    background: #4CAF50;
+    color: white;
+    padding: 16px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    max-width: 350px;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
