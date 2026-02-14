@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚽ Football Fan App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚽ Football Fan App</h1>
+            <p>Следите за матчами в реальном времени!</p>
+        </header>
+
+        <div class="matches-container" id="matchesContainer">
+            <h2>Текущие матчи</h2>
+            <div class="loading" id="loading">Загрузка...</div>
+            <div class="matches-list" id="matchesList"></div>
+        </div>
+
+        <div class="subscribe-section">
+            <h2>🔔 Подписаться на уведомления</h2>
+            <form id="subscribeForm">
+                <input type="text" id="userId" placeholder="Ваш ID (или имя)" required>
+                <input type="email" id="email" placeholder="Email (опционально)">
+                <input type="tel" id="phone" placeholder="Телефон (опционально)">
+                <input type="text" id="teamName" placeholder="Команда (например: Зенит)" required>
+                <button type="submit">Подписаться</button>
+            </form>
+            <div id="subscribeResult"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
